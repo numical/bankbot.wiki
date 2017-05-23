@@ -1,3 +1,5 @@
+### Directories
+
 * lib
     * channels
         * console
