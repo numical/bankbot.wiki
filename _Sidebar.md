@@ -16,3 +16,4 @@
     * services
     * tools
 * spec
+    * subdirs...
