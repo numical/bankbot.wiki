@@ -4,7 +4,7 @@
     * channels
         * console
         * http
-        * process
+        * sms
         * web
     * chatbot
     * commands
