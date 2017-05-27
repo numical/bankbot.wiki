@@ -12,7 +12,7 @@ Use [Node.js](https://nodejs.org/en/) and its ecosystem of plug-ins to provide a
 
 The following pages are available:
 * [[Background|Background]] - why this project exists
-* [[Getting Started|Getting Started]] - 
+* [[Getting Started|Getting Started]]
 * [[Technical Overview|Technical Overview]] - how this project works
 
 
